@@ -1,4 +1,4 @@
-# DAMAS
+# DAMAS Team Project
 
 A furniture storefront for browsing collections, exploring products, saving
 favourites and placing orders.
